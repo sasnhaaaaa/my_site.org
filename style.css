@@ -1,0 +1,32 @@
+button{
+  display: block;
+  margin: 100px auto;
+  color: orangered;
+  background: linear-gradient(270deg, blueviolet, yellow, lime);
+  background-size: 600% 600%;
+  padding: 100px 130px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  
+  animation: gradientBG 10s ease infinite;
+}
+
+.h1{
+  color: forestgreen;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #4ade80);
+  background-size: 600% 600%;
+
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
